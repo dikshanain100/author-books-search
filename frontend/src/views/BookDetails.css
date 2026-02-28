@@ -1,0 +1,168 @@
+.book-details-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.book-details-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.book-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px;
+}
+
+.book-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 2.5em;
+  line-height: 1.2;
+}
+
+.book-meta {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.book-rating-large {
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.book-price-large {
+  font-size: 2em;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+
+.book-sections {
+  padding: 40px;
+}
+
+.book-section {
+  margin-bottom: 40px;
+}
+
+.book-section:last-child {
+  margin-bottom: 0;
+}
+
+.book-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+}
+
+.book-section p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.1em;
+}
+
+.review-content {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 4px solid #667eea;
+}
+
+.review-text {
+  font-style: italic;
+  color: #333;
+  margin: 0;
+}
+
+.purchase-info {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.info-value {
+  font-weight: 700;
+  color: #333;
+}
+
+.price-highlight {
+  color: #667eea;
+  font-size: 1.3em;
+}
+
+.buy-button {
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 1.2em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.buy-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.buy-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .book-header h1 {
+    font-size: 1.8em;
+  }
+
+  .book-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .book-sections {
+    padding: 25px;
+  }
+
+  .book-section h2 {
+    font-size: 1.4em;
+  }
+}

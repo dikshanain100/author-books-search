@@ -1,0 +1,19 @@
+{
+  "name": "author-books-app",
+  "version": "1.0.0",
+  "description": "Full stack application for searching author books",
+  "scripts": {
+    "install-all": "yarn install && cd backend && yarn install --ignore-engines && cd ../frontend && yarn install",
+    "start": "concurrently --names \"BACKEND,FRONTEND\" --prefix-colors \"bgBlue.bold,bgMagenta.bold\" \"yarn start:backend\" \"yarn start:frontend\"",
+    "start:backend": "cd backend && yarn start",
+    "start:frontend": "cd frontend && yarn start"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "graphql"
+  ]
+}

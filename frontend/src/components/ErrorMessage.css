@@ -1,0 +1,32 @@
+.error-message {
+  background-color: #fee;
+  color: #c33;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #c33;
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.error-icon {
+  font-size: 24px;
+}
+
+.error-message p {
+  margin: 0;
+  flex: 1;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

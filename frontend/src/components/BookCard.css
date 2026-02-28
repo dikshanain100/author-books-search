@@ -1,0 +1,50 @@
+.book-card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  height: 100%;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: #667eea;
+}
+
+.book-card-content h4 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 1.2em;
+  min-height: 50px;
+}
+
+.book-description {
+  color: #555;
+  font-size: 0.9em;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  min-height: 60px;
+}
+
+.book-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.book-rating {
+  font-weight: 600;
+  color: #ff9800;
+  font-size: 1.1em;
+}
+
+.book-price {
+  font-weight: 700;
+  color: #667eea;
+  font-size: 1.3em;
+}

@@ -1,0 +1,159 @@
+{
+  "authors": [
+    {
+      "id": "1",
+      "name": "J.K. Rowling",
+      "bio": "British author best known for the Harry Potter series",
+      "books": [
+        {
+          "id": "b1",
+          "title": "Harry Potter and the Philosopher's Stone",
+          "description": "The first book in the Harry Potter series follows young wizard Harry Potter as he discovers his magical heritage and begins his education at Hogwarts School of Witchcraft and Wizardry.",
+          "review": "A magical beginning to an epic series. Rowling creates a rich, imaginative world that captivates readers of all ages.",
+          "rating": 4.8,
+          "price": 12.99
+        },
+        {
+          "id": "b2",
+          "title": "Harry Potter and the Chamber of Secrets",
+          "description": "Harry's second year at Hogwarts is marked by mysterious attacks and the legend of the Chamber of Secrets.",
+          "review": "A thrilling sequel that deepens the mythology and raises the stakes for our young heroes.",
+          "rating": 4.7,
+          "price": 13.99
+        },
+        {
+          "id": "b3",
+          "title": "Harry Potter and the Prisoner of Azkaban",
+          "description": "Harry learns more about his past as a dangerous prisoner escapes from Azkaban and appears to be hunting him.",
+          "review": "The series takes a darker turn with more complex themes and character development.",
+          "rating": 4.9,
+          "price": 14.99
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "George R.R. Martin",
+      "bio": "American novelist and screenwriter, creator of the A Song of Ice and Fire series",
+      "books": [
+        {
+          "id": "b4",
+          "title": "A Game of Thrones",
+          "description": "The first book in A Song of Ice and Fire series. Political intrigue and power struggles unfold in the Seven Kingdoms of Westeros.",
+          "review": "An epic fantasy masterpiece with complex characters and unpredictable plot twists.",
+          "rating": 4.8,
+          "price": 15.99
+        },
+        {
+          "id": "b5",
+          "title": "A Clash of Kings",
+          "description": "The war of the Five Kings erupts as multiple factions battle for control of the Iron Throne.",
+          "review": "Expands the world brilliantly while maintaining the intricate plotting of the first book.",
+          "rating": 4.7,
+          "price": 16.99
+        },
+        {
+          "id": "b6",
+          "title": "A Storm of Swords",
+          "description": "The third installment brings shocking revelations and game-changing events to Westeros.",
+          "review": "The most shocking and emotionally powerful book in the series so far.",
+          "rating": 4.9,
+          "price": 17.99
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "J.R.R. Tolkien",
+      "bio": "English writer and philologist, author of The Lord of the Rings trilogy",
+      "books": [
+        {
+          "id": "b7",
+          "title": "The Hobbit",
+          "description": "Bilbo Baggins embarks on an unexpected journey with a group of dwarves to reclaim their homeland from the dragon Smaug.",
+          "review": "A charming adventure story that laid the foundation for Middle-earth.",
+          "rating": 4.7,
+          "price": 11.99
+        },
+        {
+          "id": "b8",
+          "title": "The Fellowship of the Ring",
+          "description": "The first part of The Lord of the Rings follows Frodo's quest to destroy the One Ring.",
+          "review": "An epic beginning to the greatest fantasy trilogy ever written.",
+          "rating": 4.9,
+          "price": 14.99
+        },
+        {
+          "id": "b9",
+          "title": "The Two Towers",
+          "description": "The fellowship is broken as the quest continues across Middle-earth.",
+          "review": "Masterful storytelling with parallel narratives that keep readers enthralled.",
+          "rating": 4.8,
+          "price": 14.99
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Agatha Christie",
+      "bio": "English writer known for her detective novels featuring Hercule Poirot and Miss Marple",
+      "books": [
+        {
+          "id": "b10",
+          "title": "Murder on the Orient Express",
+          "description": "Detective Hercule Poirot investigates a murder on the famous Orient Express train, where every passenger is a suspect.",
+          "review": "A masterclass in mystery writing with an unforgettable twist ending.",
+          "rating": 4.6,
+          "price": 10.99
+        },
+        {
+          "id": "b11",
+          "title": "And Then There Were None",
+          "description": "Ten strangers are invited to an island where they are accused of past crimes and begin dying one by one.",
+          "review": "Christie's most famous work and one of the best-selling mystery novels of all time.",
+          "rating": 4.8,
+          "price": 11.99
+        },
+        {
+          "id": "b12",
+          "title": "Death on the Nile",
+          "description": "A honeymoon cruise on the Nile turns deadly when a passenger is murdered.",
+          "review": "Exotic setting and clever plotting make this a standout Christie mystery.",
+          "rating": 4.5,
+          "price": 10.99
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Stephen King",
+      "bio": "American author of horror, supernatural fiction, suspense, and fantasy novels",
+      "books": [
+        {
+          "id": "b13",
+          "title": "The Shining",
+          "description": "A family's winter caretaking job at an isolated hotel descends into madness and terror.",
+          "review": "A chilling psychological horror that showcases King's mastery of character and atmosphere.",
+          "rating": 4.7,
+          "price": 13.99
+        },
+        {
+          "id": "b14",
+          "title": "It",
+          "description": "A group of friends confronts an ancient evil that takes the form of a terrifying clown.",
+          "review": "An epic horror novel that explores friendship, fear, and the power of memory.",
+          "rating": 4.6,
+          "price": 16.99
+        },
+        {
+          "id": "b15",
+          "title": "The Stand",
+          "description": "After a deadly plague wipes out most of humanity, survivors must choose between good and evil.",
+          "review": "King's apocalyptic masterpiece blends horror, fantasy, and social commentary.",
+          "rating": 4.8,
+          "price": 18.99
+        }
+      ]
+    }
+  ]
+}
