@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"d:\\\\Diksha\\\\Study\\\\AI\\\\Claude\\\\package-lock.json\")",
+      "Bash(del \"d:\\\\Diksha\\\\Study\\\\AI\\\\Claude\\\\backend\\\\package-lock.json\")",
+      "Bash(del \"d:\\\\Diksha\\\\Study\\\\AI\\\\Claude\\\\frontend\\\\package-lock.json\")",
+      "Bash(yarn install:*)",
+      "Bash(npm install:*)",
+      "Bash(where:*)",
+      "Bash(echo:*)",
+      "Bash(npm root:*)",
+      "Bash(\"/c/Users/Sourav Nehra/AppData/Roaming/npm/yarn\" install)",
+      "Bash(\"/c/Users/Sourav Nehra/AppData/Roaming/npm/yarn\" install --ignore-engines)"
+    ]
+  }
+}
