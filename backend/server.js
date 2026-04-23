@@ -4,6 +4,7 @@ const { buildSchema } = require('graphql');
 const cors = require('cors');
 const fs = require('fs');
 const path = require('path');
+const { createResolvers } = require('./resolvers');
 
 // Read data from JSON file
 const dataPath = path.join(__dirname, 'data.json');
@@ -38,54 +39,7 @@ const schema = buildSchema(`
 `);
 
 // Root resolver
-const root = {
-  getAllAuthors: () => {
-    return data.authors.map(author => ({
-      ...author,
-      bookCount: author.books.length
-    }));
-  },
-
-  getAuthorById: ({ id }) => {
-    const author = data.authors.find(a => a.id === id);
-    if (author) {
-      return {
-        ...author,
-        bookCount: author.books.length
-      };
-    }
-    return null;
-  },
-
-  searchAuthor: ({ name }) => {
-    const author = data.authors.find(
-      (a) => a.name.toLowerCase() === name.toLowerCase()
-    );
-
-    if (author) {
-      return {
-        ...author,
-        bookCount: author.books.length
-      };
-    }
-    return null;
-  },
-
-  getBookById: ({ bookId }) => {
-    for (const author of data.authors) {
-      const book = author.books.find(b => b.id === bookId);
-      if (book) {
-        return book;
-      }
-    }
-    return null;
-  },
-
-  getBooksByAuthor: ({ authorId }) => {
-    const author = data.authors.find(a => a.id === authorId);
-    return author ? author.books : [];
-  }
-};
+const root = createResolvers(data);
 
 const app = express();
 

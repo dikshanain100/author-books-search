@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "description": "React frontend for author books search",
   "private": true,
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^14.5.0"
+  },
   "dependencies": {
     "@types/node": "^25.2.1",
     "@types/react": "^19.2.13",
@@ -20,6 +25,11 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "lint": "eslint src --ext .ts,.tsx --max-warnings=0"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^react-router-dom$": "<rootDir>/node_modules/react-router-dom/dist/index.js"
+    }
   },
   "eslintConfig": {
     "extends": [
