@@ -54,7 +54,7 @@ jobs:
             });
 
   backend:
-    name: Backend (Lint)
+    name: Backend (Lint / Test)
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -75,6 +75,9 @@ jobs:
 
       - name: Lint
         run: yarn lint
+
+      - name: Test
+        run: yarn test
 
       - name: Notify on failure
         if: failure()
